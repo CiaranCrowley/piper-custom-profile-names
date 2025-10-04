@@ -94,7 +94,7 @@ class MousePerspective(Gtk.Overlay):
             connect_signal_with_weak_ref(
                 self, profile, "notify::dirty", self._on_profile_notify_dirty
             )
-            row = ProfileRow(profile)
+            row = ProfileRow(profile, device)
             self.listbox_profiles.insert(row, profile.index)
 
         self._on_profile_notify_disabled(active_profile, None)

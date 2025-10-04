@@ -36,13 +36,32 @@
           </packing>
         </child>
         <child>
-          <object class="GtkLabel" id="title">
+          <object class="GtkStack" id="title_stack">
             <property name="visible">True</property>
             <property name="can-focus">False</property>
-            <property name="valign">baseline</property>
-            <property name="label">Profile 1</property>
-            <property name="single-line-mode">True</property>
-            <property name="track-visited-links">False</property>
+            <child>
+              <object class="GtkLabel" id="title">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="valign">baseline</property>
+                <property name="label">Profile 1</property>
+                <property name="single-line-mode">True</property>
+                <property name="track-visited-links">False</property>
+              </object>
+              <packing>
+                <property name="position">0</property>
+              </packing>
+            </child>
+            <child>
+              <object class="GtkEntry" id="title_entry">
+                <property name="visible">False</property>
+                <property name="can-focus">True</property>
+                <property name="activates-default">True</property>
+              </object>
+              <packing>
+                <property name="position">1</property>
+              </packing>
+            </child>
           </object>
           <packing>
             <property name="expand">False</property>
